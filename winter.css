@@ -1,0 +1,31 @@
+body{margin:0;background:#03112a}
+#winter{position:fixed;inset:0;overflow:hidden;text-align:center;color:#ffefcc;font:16px Georgia,"Songti SC",SimSun,serif;z-index:12;user-select:none;background:transparent}
+#winter[hidden],#winter [hidden]{display:none}
+#winter canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+#stage{cursor:pointer}
+#winter header,#winter footer{position:absolute;left:0;width:100%;pointer-events:none;text-shadow:0 2px 13px #00102a}
+#winter header{top:8%;font-size:clamp(10px,1.6vh,14px);letter-spacing:.32em;color:#ffdb97;transition:opacity .65s}
+#winter h1{color:#fff2cc;font:italic 400 min(10.6vw,7.5vh) Georgia,serif;letter-spacing:-.035em;margin:.22em 0}
+#winter footer{bottom:max(6%,env(safe-area-inset-bottom));display:grid;justify-items:center;gap:14px}
+#winter button{pointer-events:auto;cursor:pointer;font:15px Georgia,SimSun,serif;color:#ffedc7;letter-spacing:.12em;padding:14px 23px;border:1px solid #efcf8799;background:#08172cd9;border-radius:40px;box-shadow:0 5px 25px #02122e44}
+#winter button:hover{background:#334156}
+#caption{font-size:clamp(15px,3.9vw,22px);letter-spacing:.06em;text-shadow:0 1px 6px #000,0 0 10px #002141}
+#keycard{box-sizing:border-box;width:min(90%,380px);padding:8px;border:1px solid #ffecb6;outline:1px solid #c6924d;outline-offset:-7px;background:linear-gradient(140deg,#fff9df,#f1d7a8);color:#52222d;border-radius:20px}
+#keycard::backdrop{background:#020b1d9e;backdrop-filter:blur(6px)}
+#keycard form{padding:42px 15px 6px}
+#keycard form>div{color:#935623;letter-spacing:.16em;font:12px Georgia}
+#keycard h2{font-size:23px;font-weight:500;letter-spacing:.06em;margin:20px 0 30px}
+#keycard input{box-sizing:border-box;display:block;margin:12px auto 20px;background:#fffae7aa;width:90%;text-align:center;border:1px solid #b9894f;border-radius:10px;padding:13px 0;font-size:16px;color:#631831}
+#keycard button{background:#751530;width:90%}
+#keycard #cancel{width:auto;position:absolute;right:7px;top:7px;background:none;border:none;color:#672039;font:24px Georgia;box-shadow:none;padding:9px 15px}
+#keycard [role=alert]{min-height:28px;margin-top:12px;color:#781431}
+@media(max-height:480px){#winter header{top:3%}#winter footer{bottom:3%}#winter button{padding:10px 15px;font-size:13px}#keycard form{padding:15px}#keycard h2{margin:12px}}
+@media(prefers-reduced-motion:reduce){#winter *{transition:none!important}}
+#winter.rising footer{bottom:max(2%,env(safe-area-inset-bottom));gap:6px}#winter.rising #caption{background:#07172e99;padding:4px 11px;border-radius:20px;font-size:14px} @media(max-height:550px){#winter.rising #caption{display:none}}
+#globeTools{position:absolute;display:flex;gap:10px;top:max(5%,env(safe-area-inset-top));width:100%;justify-content:center}#globeTools button{font-size:13px;padding:11px 17px} @media(max-height:590px){#globeTools{top:12px;left:12px;display:grid;width:auto}#caption{display:none}}
+
+@media(min-aspect-ratio: 3/5){#winter footer{bottom:3%}#winter #caption{position:fixed;top:1.1%;font-size:13px}#winter.rising #caption{top:4%}#globeTools{top:5%}} @media(max-height:490px) and (orientation:landscape){#winter footer,#winter.rising footer{width:auto;right:3%;left:auto;bottom:6%}#globeTools{top:4%}#winter h1{font-size:6vh}}
+
+.travelling #studio,.travelling #music,.travelling #wish{visibility:hidden}
+
+#winter::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse,#fff,#a3eaff 50%,#3673dc);opacity:var(--flash,0);pointer-events:none}
